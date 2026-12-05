@@ -28,7 +28,6 @@
 
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      if (form.company && form.company.value) return; // a bot filled the hidden field
       var email = (form.email.value || "").trim();
       var checked = form.querySelector('input[name="platform"]:checked');
       var platform = checked ? checked.value : null;
